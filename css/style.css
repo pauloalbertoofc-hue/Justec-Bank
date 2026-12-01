@@ -482,3 +482,27 @@ body:has(#app-modal:not(.hidden)), body:has(dialog[open]) { overflow: hidden; }
 .med-case button { width:100%; min-height:44px; border:1px solid #64748b; border-radius:10px; padding:10px; }
 #med-form:not([hidden]) { display:grid; gap:12px; margin-block:12px; }
 #med-form select { width:100%; }
+
+/* MED hub — orange accent, existing banking palette retained. */
+#home-services .demo-services button.med-shortcut i { color:#ff9a27; background:#442a17; border:2px solid #ff8a00; box-shadow:0 0 14px #ff8a0040; }
+#home-services .demo-services button.med-shortcut:hover i { background:#57351b; }
+#home-services .demo-services button.med-shortcut span { color:#ff9a27; font-weight:800; }
+#home-services .demo-services button span { max-width:100%; overflow-wrap:normal; font-size:11px; }
+#home-services .demo-services button:last-child { flex-basis:112px; }
+.med-hub { padding-bottom:112px; }
+.med-hub:not(.hidden) { display:grid; gap:16px; }
+.med-heading { display:flex; align-items:center; gap:12px; padding:16px; border-radius:14px; border-left:4px solid #ff8a00; background:linear-gradient(110deg,#121929,#382417); }
+.med-heading > i { font-size:30px; color:#ff8a00; }
+.med-heading button { min-width:44px; min-height:44px; border-radius:10px; background:#223047; }
+.med-heading h2 { font-size:24px; font-weight:900; color:#fff; }
+.med-heading p { font-size:12px; color:#e2e8f0; }
+.med-intro { border-left:4px solid #ff8a00; }
+.med-intro h3,.med-tools h3 { font-weight:800; color:#ff9a27; margin-bottom:10px; }
+.med-intro p { line-height:1.55; color:#cbd5e1; font-size:14px; }
+.med-tools { display:grid; gap:10px; }
+.med-tools button.med-tool { display:grid; grid-template-columns:44px minmax(0,1fr) 16px; align-items:center; gap:12px; text-align:left; width:100%; min-height:76px; padding:12px; margin:0; border:1px solid #475569; border-radius:12px; background:#192334; color:#f8fafc; }
+.med-tool > i:first-child { display:grid; place-items:center; width:44px; height:44px; border-radius:12px; color:#ff9a27; background:#38291f; font-size:20px; }
+.med-tool strong,.med-tool small { display:block; }
+.med-tool strong { font-size:14px; }
+.med-tool small { font-size:12px; color:#cbd5e1; line-height:1.5; margin-top:4px; }
+.med-tool:focus-visible,.med-heading button:focus-visible { outline:2px solid #ff9a27; outline-offset:2px; }
